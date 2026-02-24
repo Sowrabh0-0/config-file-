@@ -1,0 +1,6 @@
+Host 13.233.85.151
+  HostName 13.233.85.151
+  IdentityFile C:\Users\307449\Downloads\sowrabh-public-server.pem
+  User ubuntu
+  ServerAliveInterval 60
+  ServerAliveCountMax 120
